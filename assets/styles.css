@@ -204,13 +204,13 @@ a:hover { color: var(--gold); }
 
 /* Logo expert de justice, plus gros, dans la marge gauche du hero (grand écran) — version claire (fond navy) */
 .hero-expert-logo { display: none; }
-@media (min-width: 1450px) {
+@media (min-width: 1560px) {
   .hero-expert-logo {
     display: block;
     position: absolute;
-    left: 28px;
-    top: 120px;
-    width: 150px;
+    left: 24px;
+    top: 110px;
+    width: 200px;
     height: auto;
     opacity: 0.95;
   }
@@ -294,6 +294,19 @@ a:hover { color: var(--gold); }
   font-size: 0.85rem;
   color: var(--muted);
   margin-top: 8px;
+}
+/* Grand écran : la photo revient dans la marge de page, à gauche du conteneur */
+@media (min-width: 1240px) {
+  .controle-grid { grid-template-columns: 240px 1fr; gap: 28px; }
+  .controle-photo {
+    width: 300px;
+    margin-left: calc((var(--maxw) - 100vw) / 2 + 8px);
+  }
+}
+/* Le texte de la section occupe toute la largeur restante (carte en dessous) */
+@media (min-width: 1021px) {
+  #controle-visuel .two-cols { grid-template-columns: 1fr; }
+  #controle-visuel .highlight-card { max-width: 680px; }
 }
 @media (max-width: 1020px) {
   .controle-grid { grid-template-columns: 1fr; }
