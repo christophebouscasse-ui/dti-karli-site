@@ -307,6 +307,14 @@ a:hover { color: var(--gold); }
   margin-top: 8px;
 }
 .controle-photo { margin: 0; }
+/* Logo drone au-dessus de la photo : mêmes tailles que le logo expert du hero */
+.controle-logo-drone { display: none; }
+@media (min-width: 861px) {
+  .controle-logo-drone { display: block; width: 120px; height: auto; margin: 0 0 14px; }
+}
+@media (min-width: 1560px) {
+  .controle-logo-drone { width: 200px; margin: 0 0 16px; }
+}
 .controle-photo img {
   width: 100%;
   border-radius: var(--radius);
