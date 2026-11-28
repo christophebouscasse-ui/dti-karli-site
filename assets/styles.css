@@ -202,25 +202,41 @@ a:hover { color: var(--gold); }
 }
 .hero .eyebrow { color: var(--gold-light); }
 
-/* Logo expert de justice, plus gros, dans la marge gauche du hero — version claire (fond navy) */
-.hero-expert-logo { display: none; }
+/* Colonne latérale du hero : logo expert de justice + zone d'intervention dessous,
+   dans la marge gauche (version claire, fond navy) */
+.hero-side { display: none; }
 @media (min-width: 861px) {
+  .hero-side {
+    display: block;
+    margin: 0 0 18px max(24px, calc((100vw - var(--maxw)) / 2 + 24px));
+  }
   .hero-expert-logo {
     display: block;
     width: 120px;
     height: auto;
-    margin: 0 0 18px max(24px, calc((100vw - var(--maxw)) / 2 + 24px));
+    margin: 0 0 10px;
     opacity: 0.95;
+  }
+  .hero-zone {
+    margin: 0;
+    max-width: 230px;
+    font-size: 0.8rem;
+    line-height: 1.45;
+    color: #cfe0ee;
+    border-left: 2px solid var(--gold-light);
+    padding-left: 8px;
   }
 }
 @media (min-width: 1560px) {
-  .hero-expert-logo {
+  .hero-side {
     position: absolute;
     left: 24px;
     top: 110px;
     margin: 0;
     width: 200px;
   }
+  .hero-expert-logo { width: 200px; margin: 0 0 12px; }
+  .hero-zone { max-width: 200px; }
 }
 
 /* ---------- Boutons ---------- */
