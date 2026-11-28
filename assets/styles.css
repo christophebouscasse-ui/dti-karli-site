@@ -472,6 +472,8 @@ a:hover { color: var(--gold); }
 .footer-inner { display: flex; flex-direction: column; gap: 18px; }
 /* Pied de page : le contenu occupe toute la largeur de la page (plus de conteneur centré) */
 .site-footer .container { max-width: none; }
+/* Header : idem, logo expert + marque + navigation sur toute la largeur */
+.site-header .container { max-width: none; }
 .footer-brand { display: flex; align-items: center; gap: 12px; color: #fff; }
 .footer-brand span { display: block; font-size: 0.82rem; color: #9fb4c7; }
 .footer-nav { display: flex; flex-wrap: wrap; gap: 18px; }
