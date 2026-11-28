@@ -38,8 +38,10 @@ img { max-width: 100%; height: auto; }
 a { color: var(--navy); }
 a:hover { color: var(--gold); }
 
+/* Pleine largeur : tout le contenu (header, hero, sections, footer) occupe
+   toute la largeur de la page, avec un simple filet de 24px sur les côtés */
 .container {
-  max-width: var(--maxw);
+  max-width: none;
   margin: 0 auto;
   padding: 0 24px;
 }
@@ -208,7 +210,7 @@ a:hover { color: var(--gold); }
 @media (min-width: 861px) {
   .hero-side {
     display: block;
-    margin: 0 0 18px max(24px, calc((100vw - var(--maxw)) / 2 + 24px));
+    margin: 0 0 18px 24px;
   }
   .hero-expert-logo {
     display: block;
@@ -327,7 +329,7 @@ a:hover { color: var(--gold); }
   color: var(--muted);
   margin-top: 8px;
 }
-/* Écran large : la photo revient dans la marge de page, à gauche du conteneur.
+/* Écran large : la photo revient dans la marge de page (bord gauche de l'écran).
    Flex (et non grid) pour que le texte suive immédiatement la photo :
    l'écart photo/texte reste constant (24px) quelle que soit la largeur d'écran. */
 @media (min-width: 1200px) {
@@ -335,7 +337,7 @@ a:hover { color: var(--gold); }
   .controle-photo {
     flex: 0 0 300px;
     width: 300px;
-    margin-left: calc((var(--maxw) - 100vw) / 2 + 8px);
+    margin-left: -16px;
   }
   .controle-grid > .two-cols { flex: 1; min-width: 0; }
 }
@@ -470,10 +472,6 @@ a:hover { color: var(--gold); }
   margin-top: 0;
 }
 .footer-inner { display: flex; flex-direction: column; gap: 18px; }
-/* Pied de page : le contenu occupe toute la largeur de la page (plus de conteneur centré) */
-.site-footer .container { max-width: none; }
-/* Header : idem, logo expert + marque + navigation sur toute la largeur */
-.site-header .container { max-width: none; }
 .footer-brand { display: flex; align-items: center; gap: 12px; color: #fff; }
 .footer-brand span { display: block; font-size: 0.82rem; color: #9fb4c7; }
 .footer-nav { display: flex; flex-wrap: wrap; gap: 18px; }
