@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" role="img" aria-label="DTI Emmanuel Karli — contrôle par drone">
-  <!-- Logo drone retravaillé : 100 % aux couleurs du thème du site (marine #16324f, or #b98a2f, or clair #d9b36a) -->
-  <g transform="translate(4,3) scale(1.22)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 120" role="img" aria-label="DTI Emmanuel Karli — contrôle par drone">
+  <!-- LOGO DRONE1 retravaillé : format large 4:1 comme l'original, 100 % aux couleurs du thème
+       (marine #16324f, or #b98a2f, or clair #d9b36a) -->
+  <g transform="translate(10,8) scale(2.35)">
     <!-- rotors : anneaux or épais, moyeux or clair -->
     <g fill="none" stroke="#b98a2f" stroke-width="2.6">
       <circle cx="9" cy="9" r="7.2"/>
@@ -27,6 +28,6 @@
     <rect x="20.5" y="29.5" width="7" height="5.5" rx="2.2" fill="#b98a2f"/>
   </g>
   <!-- texte : DTI EMMANUEL KARLI -->
-  <text x="74" y="30" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="2" fill="#16324f">DTI</text>
-  <text x="74" y="52" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="3.5" fill="#b98a2f">EMMANUEL KARLI</text>
+  <text x="140" y="62" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="4" fill="#16324f">DTI</text>
+  <text x="142" y="102" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="600" letter-spacing="7" fill="#b98a2f">EMMANUEL KARLI</text>
 </svg>
