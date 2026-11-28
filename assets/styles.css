@@ -352,9 +352,10 @@ a:hover { color: var(--gold); }
 }
 
 /* ---------- Cartes ---------- */
+/* Cartes de services en pleine largeur : une carte par ligne, sur toute la largeur */
 .cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: 1fr;
   gap: 20px;
   margin-top: 8px;
 }
