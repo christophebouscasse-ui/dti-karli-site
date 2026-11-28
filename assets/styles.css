@@ -56,6 +56,14 @@ a:hover { color: var(--gold); }
 }
 .skip-link:focus { left: 0; color: #fff; }
 
+/* ---------- Logo expert (haut à gauche) ---------- */
+.brand-expert {
+  display: flex;
+  align-items: center;
+  flex: none;
+}
+.brand-expert-logo { height: 42px; width: auto; display: block; }
+
 /* ---------- Header ---------- */
 .site-header {
   position: sticky;
@@ -375,6 +383,7 @@ a:hover { color: var(--gold); }
 /* ---------- Responsive ---------- */
 @media (max-width: 860px) {
   .two-cols, .contact-cols { grid-template-columns: 1fr; }
+  .brand-expert-logo { height: 32px; }
   .nav-toggle { display: flex; }
   .main-nav {
     display: none;
