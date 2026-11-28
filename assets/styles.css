@@ -240,6 +240,9 @@ a:hover { color: var(--gold); }
   }
   .hero-expert-logo { width: 200px; margin: 0 0 14px; }
   .hero-zone { max-width: 210px; font-size: 1.15rem; }
+  /* Marge à gauche du texte du hero pour laisser voir le logo expert dans la marge
+     (24px de bord + 200px de logo + 24px d'écart = 248px) */
+  .hero .container { padding-left: 248px; }
 }
 
 /* ---------- Boutons ---------- */
