@@ -219,12 +219,13 @@ a:hover { color: var(--gold); }
   }
   .hero-zone {
     margin: 0;
-    max-width: 230px;
-    font-size: 0.8rem;
-    line-height: 1.45;
-    color: #cfe0ee;
-    border-left: 2px solid var(--gold-light);
-    padding-left: 8px;
+    max-width: 300px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #eaf2fa;
+    border-left: 3px solid var(--gold-light);
+    padding-left: 10px;
   }
 }
 @media (min-width: 1560px) {
@@ -235,8 +236,8 @@ a:hover { color: var(--gold); }
     margin: 0;
     width: 200px;
   }
-  .hero-expert-logo { width: 200px; margin: 0 0 12px; }
-  .hero-zone { max-width: 200px; }
+  .hero-expert-logo { width: 200px; margin: 0 0 14px; }
+  .hero-zone { max-width: 210px; font-size: 1.15rem; }
 }
 
 /* ---------- Boutons ---------- */
