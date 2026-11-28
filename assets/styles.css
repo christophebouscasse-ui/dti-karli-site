@@ -264,7 +264,7 @@ a:hover { color: var(--gold); }
   align-items: start;
 }
 
-/* ---------- Contrôle visuel par drone : photo à gauche + contenu ---------- */
+/* ---------- Contrôle visuel par drone : photo dans la marge gauche + contenu ---------- */
 .controle-grid {
   display: grid;
   grid-template-columns: 320px 1fr;
@@ -276,6 +276,7 @@ a:hover { color: var(--gold); }
 .controle-photo img {
   width: 100%;
   border-radius: var(--radius);
+  border: 6px solid #fff;
   box-shadow: var(--card-shadow);
   display: block;
 }
@@ -284,9 +285,17 @@ a:hover { color: var(--gold); }
   color: var(--muted);
   margin-top: 8px;
 }
+/* Grand écran : la photo déborde dans la marge de page, à gauche du conteneur */
+@media (min-width: 1240px) {
+  .controle-grid { grid-template-columns: 240px 1fr; gap: 28px; }
+  .controle-photo {
+    width: 300px;
+    margin-left: calc((var(--maxw) - 100vw) / 2 + 8px);
+  }
+}
 @media (max-width: 1020px) {
   .controle-grid { grid-template-columns: 1fr; }
-  .controle-photo { max-width: 480px; }
+  .controle-photo { max-width: 480px; margin-left: 0; }
 }
 
 /* ---------- Cartes ---------- */
