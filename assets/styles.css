@@ -285,7 +285,7 @@ a:hover { color: var(--gold); }
 .controle-grid {
   display: grid;
   grid-template-columns: 320px 1fr;
-  gap: 32px;
+  gap: 24px;
   align-items: start;
   margin-top: 8px;
 }
@@ -302,13 +302,17 @@ a:hover { color: var(--gold); }
   color: var(--muted);
   margin-top: 8px;
 }
-/* Écran large : la photo revient dans la marge de page, à gauche du conteneur */
+/* Écran large : la photo revient dans la marge de page, à gauche du conteneur.
+   Flex (et non grid) pour que le texte suive immédiatement la photo :
+   l'écart photo/texte reste constant (24px) quelle que soit la largeur d'écran. */
 @media (min-width: 1200px) {
-  .controle-grid { grid-template-columns: 240px 1fr; gap: 28px; }
+  .controle-grid { display: flex; gap: 24px; }
   .controle-photo {
+    flex: 0 0 300px;
     width: 300px;
     margin-left: calc((var(--maxw) - 100vw) / 2 + 8px);
   }
+  .controle-grid > .two-cols { flex: 1; min-width: 0; }
 }
 /* Le texte de la section occupe toute la largeur restante (carte en dessous) */
 @media (min-width: 861px) {
