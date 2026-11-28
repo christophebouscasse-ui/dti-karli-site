@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 155" role="img" aria-label="Expert de justice près la Cour d'Appel d'Agen">
+  <!-- version claire : fond hero navy, badge blanc/or -->
+  <circle cx="75" cy="48" r="40" fill="rgba(255,255,255,0.07)" stroke="#d9b36a" stroke-width="3"/>
+  <g stroke="#d9b36a" stroke-width="3" stroke-linecap="round" fill="none">
+    <line x1="75" y1="30" x2="75" y2="66"/>
+    <line x1="62" y1="70" x2="88" y2="70"/>
+    <line x1="55" y1="35" x2="95" y2="35"/>
+    <line x1="55" y1="35" x2="48" y2="53"/>
+    <line x1="55" y1="35" x2="62" y2="53"/>
+    <line x1="95" y1="35" x2="88" y2="53"/>
+    <line x1="95" y1="35" x2="102" y2="53"/>
+  </g>
+  <path d="M48 53 A7 7 0 0 0 62 53 Z" fill="#d9b36a"/>
+  <path d="M88 53 A7 7 0 0 0 102 53 Z" fill="#d9b36a"/>
+  <circle cx="75" cy="26" r="3.2" fill="#d9b36a"/>
+  <text x="75" y="112" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#ffffff" letter-spacing="0.5">EXPERT DE JUSTICE</text>
+  <text x="75" y="132" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#d9b36a">près la Cour d'Appel d'Agen</text>
+</svg>

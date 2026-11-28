@@ -56,13 +56,8 @@ a:hover { color: var(--gold); }
 }
 .skip-link:focus { left: 0; color: #fff; }
 
-/* ---------- Logo drone + texte (section Contrôle visuel) ---------- */
-.section-logo {
-  height: 56px;
-  width: auto;
-  display: block;
-  margin: 0 0 12px;
-}
+/* ---------- Logo drone (lockup « DTI EMMANUEL KARLI ») dans le header ---------- */
+.brand-logo-drone { height: 46px; width: auto; display: block; }
 
 /* ---------- Logo expert (haut à gauche) ---------- */
 .brand-expert {
@@ -154,6 +149,7 @@ a:hover { color: var(--gold); }
 
 /* ---------- Hero ---------- */
 .hero {
+  position: relative;
   background:
     radial-gradient(1000px 480px at 85% -10%, rgba(185, 138, 47, 0.16), transparent 60%),
     linear-gradient(160deg, var(--navy-dark) 0%, var(--navy) 55%, #1d4468 100%);
@@ -205,6 +201,20 @@ a:hover { color: var(--gold); }
   margin: 0 0 8px;
 }
 .hero .eyebrow { color: var(--gold-light); }
+
+/* Logo expert de justice, plus gros, dans la marge gauche du hero (grand écran) — version claire (fond navy) */
+.hero-expert-logo { display: none; }
+@media (min-width: 1450px) {
+  .hero-expert-logo {
+    display: block;
+    position: absolute;
+    left: 28px;
+    top: 120px;
+    width: 150px;
+    height: auto;
+    opacity: 0.95;
+  }
+}
 
 /* ---------- Boutons ---------- */
 .btn {
@@ -264,7 +274,7 @@ a:hover { color: var(--gold); }
   align-items: start;
 }
 
-/* ---------- Contrôle visuel par drone : photo dans la marge gauche + contenu ---------- */
+/* ---------- Contrôle visuel par drone : photo à gauche, recadrée dans le conteneur ---------- */
 .controle-grid {
   display: grid;
   grid-template-columns: 320px 1fr;
@@ -284,14 +294,6 @@ a:hover { color: var(--gold); }
   font-size: 0.85rem;
   color: var(--muted);
   margin-top: 8px;
-}
-/* Grand écran : la photo déborde dans la marge de page, à gauche du conteneur */
-@media (min-width: 1240px) {
-  .controle-grid { grid-template-columns: 240px 1fr; gap: 28px; }
-  .controle-photo {
-    width: 300px;
-    margin-left: calc((var(--maxw) - 100vw) / 2 + 8px);
-  }
 }
 @media (max-width: 1020px) {
   .controle-grid { grid-template-columns: 1fr; }
