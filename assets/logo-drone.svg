@@ -1,17 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Inspection par drone">
-  <g stroke="#16324f" stroke-width="2.4" stroke-linecap="round" fill="none">
-    <line x1="24" y1="24" x2="10" y2="10"/>
-    <line x1="24" y1="24" x2="38" y2="10"/>
-    <line x1="24" y1="24" x2="10" y2="38"/>
-    <line x1="24" y1="24" x2="38" y2="38"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" role="img" aria-label="DTI Emmanuel Karli — contrôle par drone">
+  <!-- drone : corps bleu marine, rotors or -->
+  <g transform="translate(2,2) scale(1.25)">
+    <g stroke="#16324f" stroke-width="2.4" stroke-linecap="round" fill="none">
+      <line x1="24" y1="24" x2="10" y2="10"/>
+      <line x1="24" y1="24" x2="38" y2="10"/>
+      <line x1="24" y1="24" x2="10" y2="38"/>
+      <line x1="24" y1="24" x2="38" y2="38"/>
+    </g>
+    <rect x="18" y="18" width="12" height="12" rx="4" fill="#16324f"/>
+    <rect x="21.5" y="30.5" width="5" height="4" rx="1.5" fill="#b98a2f"/>
+    <g fill="none" stroke="#b98a2f" stroke-width="2">
+      <circle cx="10" cy="10" r="6"/>
+      <circle cx="38" cy="10" r="6"/>
+      <circle cx="10" cy="38" r="6"/>
+      <circle cx="38" cy="38" r="6"/>
+    </g>
+    <circle cx="24" cy="24" r="2.2" fill="#d9b36a"/>
   </g>
-  <rect x="18" y="18" width="12" height="12" rx="4" fill="#16324f"/>
-  <rect x="21.5" y="30.5" width="5" height="4" rx="1.5" fill="#b98a2f"/>
-  <g fill="none" stroke="#b98a2f" stroke-width="2">
-    <circle cx="10" cy="10" r="6"/>
-    <circle cx="38" cy="10" r="6"/>
-    <circle cx="10" cy="38" r="6"/>
-    <circle cx="38" cy="38" r="6"/>
-  </g>
-  <circle cx="24" cy="24" r="2.2" fill="#d9b36a"/>
+  <!-- texte : DTI EMMANUEL KARLI -->
+  <text x="72" y="30" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="2" fill="#16324f">DTI</text>
+  <text x="72" y="52" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="3.5" fill="#b98a2f">EMMANUEL KARLI</text>
 </svg>

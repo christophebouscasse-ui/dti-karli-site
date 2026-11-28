@@ -56,12 +56,12 @@ a:hover { color: var(--gold); }
 }
 .skip-link:focus { left: 0; color: #fff; }
 
-/* ---------- Icône de section (ex. drone) ---------- */
-.section-icon {
-  height: 34px;
-  width: 34px;
-  vertical-align: -8px;
-  margin-right: 10px;
+/* ---------- Logo drone + texte (section Contrôle visuel) ---------- */
+.section-logo {
+  height: 56px;
+  width: auto;
+  display: block;
+  margin: 0 0 12px;
 }
 
 /* ---------- Logo expert (haut à gauche) ---------- */
