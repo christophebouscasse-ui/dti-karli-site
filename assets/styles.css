@@ -327,6 +327,8 @@ a:hover { color: var(--gold); }
   box-shadow: var(--card-shadow);
   display: block;
 }
+/* Galerie verticale : les 3 photos drone les unes sous les autres dans la colonne */
+.controle-photo img + img { margin-top: 12px; }
 .controle-photo figcaption {
   font-size: 0.85rem;
   color: var(--muted);
